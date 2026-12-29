@@ -57,3 +57,7 @@ I'm in the final year of a B.Tech in Electronics and Computer Programming at K J
 ## Say hello
 
 Have a role or a project in mind? [Send me a message](https://code-hvs.vercel.app/contact).
+
+## Random dev quote
+
+![A random quote about programming](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
