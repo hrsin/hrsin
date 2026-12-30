@@ -4,18 +4,18 @@ I'm a software engineer in Mumbai. I build data pipelines, AI tools and web apps
 
 I'm in the final year of a B.Tech in Electronics and Computer Programming at K J Somaiya College of Engineering, with honors in Data Science and Machine Learning. I graduate in August 2027.
 
-[![Website](https://img.shields.io/badge/Website-code--hvs.vercel.app-5B4BDB?style=for-the-badge)](https://code-hvs.vercel.app)
+[![Website](https://img.shields.io/badge/Website-code--hvs.com-5B4BDB?style=for-the-badge)](https://code-hvs.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/harshvsingh2027)
-[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-24292F?style=for-the-badge)](https://code-hvs.vercel.app/resume.pdf)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-24292F?style=for-the-badge)](https://code-hvs.com/resume.pdf)
 
 ## Projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Verse](https://code-hvs.vercel.app/projects/verse-job-tracker) | Desktop job tracker that uses an LLM to read job postings and résumés, then analyzes the skills the market asks for | React, Electron, PostgreSQL, Google Gemini |
-| [Lap-analysis toolchain](https://code-hvs.vercel.app/projects/lap-analysis-toolchain) | Pipelines that filter, decode and evaluate race car data, making lap analysis 3x faster | Python |
-| [Portfolio](https://code-hvs.vercel.app) ([code](https://github.com/hrsin/code-hvs)) | My website, set in an interactive 3D city | Astro, TypeScript, Three.js |
-| [Orion Racing India website](https://code-hvs.vercel.app/projects/orion-website) ([live](https://www.orionracingindia.com/)) | Responsive site for a student engineering team's projects, recruitment and sponsors | React, Node.js, JavaScript, Vercel |
+| [Verse](https://code-hvs.com/projects/verse-job-tracker) | Desktop job tracker that uses an LLM to read job postings and résumés, then analyzes the skills the market asks for | React, Electron, PostgreSQL, Google Gemini |
+| [Lap-analysis toolchain](https://code-hvs.com/projects/lap-analysis-toolchain) | Pipelines that filter, decode and evaluate race car data, making lap analysis 3x faster | Python |
+| [Portfolio](https://code-hvs.com) ([code](https://github.com/hrsin/code-hvs)) | My website, set in an interactive 3D city | Astro, TypeScript, Three.js |
+| [Orion Racing India website](https://code-hvs.com/projects/orion-website) ([live](https://www.orionracingindia.com/)) | Responsive site for a student engineering team's projects, recruitment and sponsors | React, Node.js, JavaScript, Vercel |
 
 ## Skills
 
@@ -56,7 +56,7 @@ I'm in the final year of a B.Tech in Electronics and Computer Programming at K J
 
 ## Say hello
 
-Have a role or a project in mind? [Send me a message](https://code-hvs.vercel.app/contact).
+Have a role or a project in mind? [Send me a message](https://code-hvs.com/contact).
 
 ## Random dev quote
 
